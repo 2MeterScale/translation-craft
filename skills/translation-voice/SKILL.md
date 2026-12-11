@@ -13,7 +13,7 @@ Voice is decided before lines are written, not found while drafting. The tools f
 
 1. **Put the contrast axis first** in the voice sheet: polite versus plain, short versus long, cold versus hot, institutional voice versus personal voice. If the cast is built as a pair, the contrast between them is the thing to protect.
 2. **For each speaker** write: who they are in two lines; phases over time (a voice may change with intimacy or events); first and second person; endings or register; signature words; banned words; speaker-tag verbs; two or three example lines; how they swear.
-3. **Pick tag verbs by build and volume.** Big commander: shouted back, bellowed. Dry elf: shot back, muttered, snapped. Small and watchful: piped up, called. Never one verb for all, never the same verb in neighbouring tags.
+3. **Pick tag verbs by build and volume.** Big commander: shouted back, bellowed. Dry and sharp: shot back, muttered, snapped. Small and watchful: piped up, called. Never one verb for all, never the same verb in neighbouring tags.
 4. **Check against the source** which voice this unit needs, and whether it is a point where the register shifts (distance closing, a switch from formal to plain).
 5. **Translate by register, not by label.** Do not turn "gentle" into a gentle-sounding stock phrase. Do not rely on endings that the target language lacks.
 

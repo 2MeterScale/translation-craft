@@ -1,6 +1,6 @@
 # Japanese to English (novel)
 
-Based on a Japanese light novel project (modern firearms in a fantasy world) with a policy, glossary, character sheet, chapter summaries and review feedback.
+Based on a Japanese genre-fiction project with a policy, glossary, character sheet, chapter summaries and review feedback.
 
 ## Setup
 
