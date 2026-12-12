@@ -10,11 +10,11 @@ Strength: A = a stated policy of the workflow; B = observed from the author's ha
 | Read the source again before discussing a line | A |
 | Ask on unsettled creative choices | A |
 | Structure analysis before drafting | A |
-| Six-layer error model; mechanical layers to Claude, voice and effect to the author | A |
+| Six-layer error model; mechanical layers to the assistant, voice and effect to the author | A |
 | Banned-phrase list in three parts, kept alive from reviews | A |
 | Form-effect pairs | A |
 | Structure thresholds (verb within 15 words, nesting 2, about 60 characters in Japanese) | A |
-| Review habits on Claude's English (too long, why this word, full sentences, too explanatory) | B |
+| Review habits on the assistant's English (too long, why this word, full sentences, too explanatory) | B |
 | Hand edits push toward plainer, spoken English | B |
 | Voice sheets with a contrast axis, no role-language endings | A |
 | Hidden-identity speaker, document-type registers | A |

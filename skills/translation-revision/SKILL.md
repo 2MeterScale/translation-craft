@@ -1,13 +1,14 @@
 ---
 name: translation-revision
-description: Use after a translation draft is done and before showing it to the author, or when the author has edited it - to check the draft layer by layer (words, syntax, rhythm, between paragraphs, voice, effect), run the mechanical screen, do the speaker test and the one-read test, check against the source for omissions and mistranslations, do a whole-text pass with bulk decisions, and write the self-report. Also use for the final read-through of a long work.
+description: Use after a translation draft is done and before showing it to the author, or when the author has edited it - to check the draft layer by layer (words, syntax, rhythm, between paragraphs, voice, effect), run the mechanical screen, do the speaker test and the one-read test, check against the source for omissions and mistranslations, do a whole-text pass with bulk decisions, and write the self-report. Also use for the final read-through of a long work. 訳文を見せる前の見直し、機械的な洗い出し、通し読み。
+license: MIT
 ---
 
 # Translation: revision and re-reading
 
 ## Overview
 
-The author splits quality into six layers and assigns each: the mechanical ones to Claude and subagents, voice and effect to themselves (permanent, not a stopgap). Claude's job here is to catch everything that is checkable and to say honestly what is not.
+The author splits quality into six layers and assigns each: the mechanical ones to the assistant and helper agents, voice and effect to themselves (permanent, not a stopgap). The assistant's job here is to catch everything that is checkable and to say honestly what is not.
 
 ```
 NOTHING GOES TO THE AUTHOR WITHOUT ITS SELF-CHECK AND SCREEN
@@ -17,17 +18,17 @@ NOTHING GOES TO THE AUTHOR WITHOUT ITS SELF-CHECK AND SCREEN
 
 | Layer | Look at | Who |
 |---|---|---|
-| 1 words | banned list, carried-over words, filler, hedges, idioms word for word | Claude, mechanical |
-| 2 syntax | main verb within about 15 words, nesting at most 2, subject-verb gap, appositive chains, double negatives, a read-back needed | Claude |
-| 3 rhythm | sentence-length spread, tense scenes in short beats, commas in urgent speech | Claude, partly mechanical |
-| 4 between paragraphs | repeated words nearby, term inconsistencies, repeated tag verbs, tense or viewpoint drift | Claude, mechanical |
-| 5 voice | with tags hidden, who speaks; the voice sheet's banned words | the author decides; Claude pre-checks |
-| 6 effect | does the reader feel what the source reader felt; reveal still a reveal; joke still a drop | the author decides; Claude reports weakness |
+| 1 words | banned list, carried-over words, filler, hedges, idioms word for word | assistant, mechanical |
+| 2 syntax | main verb within about 15 words, nesting at most 2, subject-verb gap, appositive chains, double negatives, a read-back needed | assistant |
+| 3 rhythm | sentence-length spread, tense scenes in short beats, commas in urgent speech | assistant, partly mechanical |
+| 4 between paragraphs | repeated words nearby, term inconsistencies, repeated tag verbs, tense or viewpoint drift | assistant, mechanical |
+| 5 voice | with tags hidden, who speaks; the voice sheet's banned words | the author decides; the assistant pre-checks |
+| 6 effect | does the reader feel what the source reader felt; reveal still a reveal; joke still a drop | the author decides; the assistant reports weakness |
 
 ## Do
 
 1. **Check against the source line by line** for omissions, additions and misreadings. Read the source again first.
-2. **Run the mechanical screen** (a read-only subagent works). It reads the project's banned list, thresholds and glossary, and reports hits by category with the line and a suggested replacement. It does not rewrite and does not judge voice or effect; unsure items are marked "needs the author".
+2. **Run the mechanical screen** (a read-only helper agent works, if your tool can run one; otherwise do it yourself as a separate pass). It reads the project's banned list, thresholds and glossary, and reports hits by category with the line and a suggested replacement. It does not rewrite and does not judge voice or effect; unsure items are marked "needs the author".
 3. **Speaker test.** Hide the tags; can each line be attributed?
 4. **One-read test.** Can the image be rebuilt in one read? Read aloud for speed; compare the pace of tense and calm scenes.
 5. **Reveal and disclosure test.** Does the reader learn things in the source's order? Refrains in their fixed form?

@@ -16,18 +16,19 @@ Based on a Japanese genre-fiction project with a policy, glossary, character she
 - A surprise lands on the event, not on a warning word such as "Suddenly" or "Now".
 - Do not translate an idiom of duty or ceremony word for word (a line meaning roughly "there is no need for such means": not "there was no need to take such measures", but "no such ceremony was required of him").
 - Do not gloss ".50 BMG".
+- A party of adventurers: pick one fixed rendering ("adventuring company" was the first choice) and record it in the glossary.
 
 ## Where hand edits point
 
-Edits made by hand to Claude's drafts of two chapters:
+Edits made by hand to the assistant's drafts of two chapters:
 
-- "Ye" to "You"; a formal address to a casual one; "in a fashion of dress" to "get-up"; a crude word to a clinical one; a literal phrase to an idiom ("had a screw loose").
+- "Ye" to "You"; a formal address for a relative to a casual one ("Uncle" to "Pops"); "in a fashion of dress" to "get-up"; a crude word to a clinical one; a literal phrase to an idiom ("the man's head was wrong somewhere" to "had a screw loose").
 - A long participle sentence made into "Seeing X, seeing Y, ...".
-- a wordy phrase to "of all things".
-- Speaker tags added where the Claude version had none ("the leader managed", "stammered the leader").
+- "a man could hardly believe it" to "of all things".
+- Speaker tags added where the assistant's version had none ("the leader managed", "stammered the leader").
 
 Direction: plainer words, shorter dependency, spoken rhythm. Read it as a trend, not a rule.
 
 ## Provisional decisions
 
-Keep a project's provisional choices (slurs, forms of address, unit spacing, quoted phrases) in its glossary, marked as overturnable by the author.
+Keep a project's provisional choices in its glossary, marked as overturnable by the author. Examples of what belongs there: a coined slur for a fantasy race, a casual "ladies and gents", ".50 BMG" with a space, a thesis phrase kept in quotation marks.

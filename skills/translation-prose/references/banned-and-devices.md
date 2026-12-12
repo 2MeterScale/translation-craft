@@ -4,7 +4,7 @@ Contents: banned categories, phrases caught in review, form-effect table, tense 
 
 ## Banned categories (the negative list)
 
-Each entry in a project's list has three parts: the bad form, why it is bad (one sentence), the better form. Without the reason a later Claude applies the rule mechanically. Categories that recur:
+Each entry in a project's list has three parts: the bad form, why it is bad (one sentence), the better form. Without the reason a later assistant applies the rule mechanically. Categories that recur:
 
 1. Connectives by reflex (However, Indeed, Moreover at paragraph starts; しかし, つまり at every turn). Cut or join with a full stop.
 2. Hedges the source does not have (seemed to, somehow, sort of; のような, かもしれない). Keep the source's certainty.
@@ -23,7 +23,7 @@ Each entry in a project's list has three parts: the bad form, why it is bad (one
 
 ## Caught in review (examples, not a full list)
 
-English from fiction drafts: stock literary phrases that sound written rather than told (vague time-fillers, "for all the world like", abstract nouns of quality, a lone short sentence standing in for a reveal). The accepted forms were plainer, concrete and physical: a plain adverb, a plain simile, a verb that shows the act.
+English from fiction drafts: "from the first", "At the rate he was moving", "for all the world like", "in unhurried fashion", "the quality of the light", "crystallization of X", "walked along the body", "made no move to oblige", "drunk on its own power", "selfless soul", "the great human", a lone "It knew." standing in for a Japanese reveal. Better forms an author accepted: "always", "Any moment now", "like", "at its leisure", "the cast of the light", "the perfected art of X", "stitched a dotted line", "did not come down", "swollen with its own power", "the most dedicated", "the hulking human". The pattern: stock literary phrases that sound written rather than told become plainer, concrete, physical forms.
 
 Japanese from Chinese-to-Japanese work: 顔色ひとつ変えずに嘘をつく, それ以上でも以下でもありません (templates); 第一優先, 超主権組織, 良性の姿勢, 批次 (carried-over words). A project's own list is the working copy.
 

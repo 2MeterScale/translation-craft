@@ -1,6 +1,7 @@
 ---
 name: translation-ui-strings
-description: Use when extending an app's short Japanese lines into English (or another language) with the author - one-line speech of a fixed character with show-conditions, strength levels, slots like {きみ} {回数} {日数} and a length cap on screen. Covers deciding the character's voice in the target language first, translating each row by what the character would say, keeping slots intact through word-order, number, article and name changes, and fitting length.
+description: Use when extending an app's short Japanese lines into English (or another language) with the author - one-line speech of a fixed character with show-conditions, strength levels, slots like {きみ} {回数} {日数} and a length cap on screen. Covers deciding the character's voice in the target language first, translating each row by what the character would say, keeping slots intact through word-order, number, article and name changes, and fitting length. アプリの短い文言（スロット、文字数の上限つき）の翻訳とローカライズ。
+license: MIT
 ---
 
 # Translation: short app lines

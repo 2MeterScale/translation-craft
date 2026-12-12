@@ -1,6 +1,7 @@
 ---
 name: translation-prose
-description: Use while drafting or fixing a translation with the author, to make each sentence stand as a native sentence of the target language (English, or Japanese) rather than the source language in costume - rebuilding structure, the author's banned "AI-sounding" phrasing, form-effect pairs, sentence-length thresholds, tense dialogue, humour and poetry, idioms, swearing, units and cultural bridging. Use when a line reads like a trace of the source, is too long, too explanatory, or too plain.
+description: Use while drafting or fixing a translation with the author, to make each sentence stand as a native sentence of the target language (English, or Japanese) rather than the source language in costume - rebuilding structure, the author's banned "AI-sounding" phrasing, form-effect pairs, sentence-length thresholds, tense dialogue, humour and poetry, idioms, swearing, units and cultural bridging. Use when a line reads like a trace of the source, is too long, too explanatory, or too plain. 訳文を翻訳調でなく自然な文にする時（長すぎる文、説明過多、直訳）。
+license: MIT
 ---
 
 # Translation: writing the target language

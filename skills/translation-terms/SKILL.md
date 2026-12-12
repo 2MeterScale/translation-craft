@@ -1,6 +1,7 @@
 ---
 name: translation-terms
-description: Use when starting or continuing a translation project with the author - to read, create or update the project's living files (glossary, consistency notes, refrain table, banned list, form-effect list, chapter summaries) and to keep terms, proper names and notation uniform. Also use when one term has two renderings, a new proper noun appears, or a chapter is finished.
+description: Use when starting or continuing a translation project with the author - to read, create or update the project's living files (glossary, consistency notes, refrain table, banned list, form-effect list, chapter summaries) and to keep terms, proper names and notation uniform. Also use when one term has two renderings, a new proper noun appears, or a chapter is finished. 用語集、禁止表現、決まり文句、章の要約、表記を育てて統一する時。
+license: MIT
 ---
 
 # Translation: terms, notation and living files

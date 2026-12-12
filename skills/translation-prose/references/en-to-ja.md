@@ -15,8 +15,8 @@ Evidence is thin here. Two sources: (1) one short English story with a draft, a 
 
 - You need not preserve the source's sentence structure or words, and doing so often produces very unnatural sentences. Find which information is weighted and translate the gist.
 - Be concise: a short "whereabouts unknown" statement over a literal rendering.
-- A "be to" construction in a procedure section is duty or order. Translate terms into Japanese rather than leaving them in the source script.
-- Read the context for the subject of a verb (who poured the drink: read the context).
+- A "be to" construction in a procedure section is duty or order. Translate terms into Japanese rather than leaving them in the source script (a long containment-room name is rendered in full, not left in English).
+- Read the context for the subject of a verb (who poured the chocolate: the entity).
 - Irony is irony: read a line as sarcasm when the context says so.
 - Merge duplicated information in the source when it is repeated.
 - Uniform terms across the whole text; Japanese punctuation; 訳注 as a footnote with a fixed label.

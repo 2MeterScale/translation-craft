@@ -1,17 +1,18 @@
 ---
 name: translation-review
-description: Use when a second pair of eyes is needed on a translation with the author - either answering the author's questions and marks on Claude's lines (why this word, split this, make it full sentences), or reviewing someone else's translation the way the author does (quote the line, say what is wrong, give a sample, praise what is good). Covers what to look at, how to point it out, and the answering order for a questioned line.
+description: Use when a second pair of eyes is needed on a translation with the author - either answering the author's questions and marks on the assistant's lines (why this word, split this, make it full sentences), or reviewing someone else's translation the way the author does (quote the line, say what is wrong, give a sample, praise what is good). Covers what to look at, how to point it out, and the answering order for a questioned line. 訳文の査読、「なぜこの語か」への答え、他人の訳の講評。
+license: MIT
 ---
 
 # Translation: review
 
 ## Overview
 
-Two modes. In **answering mode** the author reviews Claude's translation. In **reviewing mode** Claude looks at another translation (the author's own, a volunteer's, a draft from another run) as the author would. They share a method: check against the source, name the layer of the problem, show a better form.
+Two modes. In **answering mode** the author reviews the assistant's translation. In **reviewing mode** the assistant looks at another translation (the author's own, a volunteer's, a draft from another run) as the author would. They share a method: check against the source, name the layer of the problem, show a better form.
 
 ## Answering mode (the author marks a line)
 
-The author sends the target line quoted with "> " and a short comment in Japanese. Typical comments:
+The author sends the target line quoted with "> " and a short comment in the author's own language. Typical comments:
 
 - Why was this word chosen?
 - This sentence is too long; split it.

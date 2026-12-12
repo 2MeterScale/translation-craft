@@ -1,6 +1,7 @@
 ---
 name: translation-voice
-description: Use before translating any passage with speakers - to decide each character's voice in the target language (first and second person, endings or register, signature words, banned words, speaker-tag verbs, swearing) and write it in a voice sheet, or when a character starts to sound like someone else, a register slips between scenes, or a new character appears.
+description: Use before translating any passage with speakers - to decide each character's voice in the target language (first and second person, endings or register, signature words, banned words, speaker-tag verbs, swearing) and write it in a voice sheet, or when a character starts to sound like someone else, a register slips between scenes, or a new character appears. 登場人物の口調（一人称・文末・特徴語・話者タグ）を訳す前に決める時、口調がぶれた時。
+license: MIT
 ---
 
 # Translation: character voices
@@ -37,7 +38,7 @@ Voice is decided before lines are written, not found while drafting. The tools f
 |---|---|
 | A polite speaker slips into plain form between scenes (four lines apart) | Close sentences in the polite form; loosen only in the allowed endings; check each scene |
 | Role-language endings crept into a dry, wary character | Banned words in the voice entry; list the lines found |
-| Texan colour turns into generic American or country-hick | Keep the preferred list short; ban the diluting forms |
+| Regional colour turns into generic American or country-hick | Keep the preferred list short; ban the diluting forms |
 
 ## Done when
 

@@ -1,13 +1,14 @@
 ---
 name: translation-drafting
-description: Use when producing the first translation (下訳) of a passage with the author - how big a unit to take, how far to rebuild the source's structure, deciding doubtful spots yourself, reporting weak spots, and handing the draft over without stacking options. Use after translation-reading and translation-voice are done.
+description: Use when producing the first translation (下訳) of a passage with the author - how big a unit to take, how far to rebuild the source's structure, deciding doubtful spots yourself, reporting weak spots, and handing the draft over without stacking options. Use after translation-reading and translation-voice are done. 下訳を一通り作る時（単位、組み替え、弱い所の報告）。
+license: MIT
 ---
 
 # Translation: the draft
 
 ## Overview
 
-The author wants one full draft quickly, with Claude's own doubts marked, so that their time goes on literary judgment and hand adjustment. Translate the whole passage in a single version, then the author adjusts by hand. Options pile up work; give no multi-option output, except on lines the author questions.
+The author wants one full draft quickly, with the assistant's own doubts marked, so that their time goes on literary judgment and hand adjustment. Translate the whole passage in a single version, then the author adjusts by hand. Options pile up work; give no multi-option output, except on lines the author questions.
 
 ## Do
 
@@ -19,7 +20,7 @@ The author wants one full draft quickly, with Claude's own doubts marked, so tha
 6. **Keep the source's slips** and list them.
 7. **Keep every non-text element** untouched if the file is marked up (translation-structured-docs).
 8. **Run the screen** (translation-revision) on the draft before handing it over.
-9. **Hand over** in Japanese: the translated text, then a short list of weak spots (line, what is weak, what you chose and why), then source slips found, then questions for the author. No A/B/C.
+9. **Hand over** in the author's own language: the translated text, then a short list of weak spots (line, what is weak, what you chose and why), then source slips found, then questions for the author. No A/B/C.
 
 ## What to put in the weak-spot list
 

@@ -1,13 +1,14 @@
 ---
 name: translation-reading
-description: Use before drafting any translation passage with the author - to read the source in full and write out its structure, narrator and point of view, devices, what the text leaves unsaid, the order in which the reader learns things, and a list of doubtful spots and source slips. Also use when a translated line "feels wrong" and the cause may be a misreading of the source.
+description: Use before drafting any translation passage with the author - to read the source in full and write out its structure, narrator and point of view, devices, what the text leaves unsaid, the order in which the reader learns things, and a list of doubtful spots and source slips. Also use when a translated line "feels wrong" and the cause may be a misreading of the source. 翻訳の前に原文を読む、構造・語り手・仕掛け・言わない事・疑いの一覧を書く時。訳文が「何か違う」と感じる時。
+license: MIT
 ---
 
 # Translation: reading the source
 
 ## Overview
 
-A draft is only as good as the reading under it. This workflow makes reading an explicit step with its own output, because Claude's default is to translate while reading and then trace the source structure. Between reading and writing sits a step of interpreting, digesting and asking, with eyes closed, how you would tell the same story yourself.
+A draft is only as good as the reading under it. This workflow makes reading an explicit step with its own output, because the assistant's default is to translate while reading and then trace the source structure. Between reading and writing sits a step of interpreting, digesting and asking, with eyes closed, how you would tell the same story yourself.
 
 ```
 NO DRAFT WITHOUT A WRITTEN READING OF THE PASSAGE
@@ -16,7 +17,7 @@ NO DRAFT WITHOUT A WRITTEN READING OF THE PASSAGE
 ## Do
 
 1. **Read the whole passage in the source, again, now.** Not the summary, not memory (always read the relevant source before discussing a translated line).
-2. **Per sentence or unit, write down** (a short note, in Japanese):
+2. **Per sentence or unit, write down** (a short note, in the author's own language):
    - subject, main verb, modifiers and what they attach to;
    - devices: reveal at the end, noun-ending, short-sentence run, quoted thought plus action, historical present, simile marker, refrain, dash or ellipsis;
    - tense and aspect;
