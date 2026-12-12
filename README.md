@@ -8,6 +8,8 @@ Directions covered: Japanese to English, Chinese to Japanese, English to Japanes
 
 Each skill is a folder with a `SKILL.md` (Agent Skills format: `name`, `description`, `license`). Copy or symlink the folders into the skills directory of your harness. Keep the real files in one place and link to them. Install all ten together: the skills refer to each other by name.
 
+Tested in Claude Code. The other tools in this table read the same format; their paths were checked against each tool's docs, not run.
+
 | Harness | Project | User |
 |---|---|---|
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` |
