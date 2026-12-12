@@ -8,7 +8,7 @@ license: MIT
 
 ## Overview
 
-This is the novel-translation method applied to a different shape of text. It is derived, not recorded: no app-line translation project backs it, so what follows takes the principles and says where they must be adapted. Parts marked "ask the author" are real open questions.
+This applies the method of the other translation skills (read, fix the voice, draft, check) to a different shape of text. It is derived, not recorded: no app-line translation project backs it, so what follows takes the principles and says where they must be adapted. Parts marked "ask the author" are real open questions.
 
 How these lines differ from fiction:
 
@@ -16,6 +16,8 @@ How these lines differ from fiction:
 - One fixed character speaks, with a personality.
 - Each row has data: time of day it may appear, what it needs, strength, and slot marks.
 - The line must fit a label on a screen.
+
+Slots are placeholders the app fills at run time: {きみ} = "you" or the player's name, {回数} = a count of times, {日数} = a count of days.
 
 The principle still applies: the target reader should feel what the source reader felt. Not a literal rendering: what would this character say in English?
 

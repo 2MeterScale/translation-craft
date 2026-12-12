@@ -20,13 +20,13 @@ Voice is decided before lines are written, not found while drafting. The tools f
 
 ## By direction
 
-- **Japanese to English.** Japanese separates people by endings and honorifics; English cannot. Use register (vocabulary, contractions, vocatives, directness) and tags. Example set: a rural American speaker in a mild-to-moderate dialect (y'all, ain't, reckon, much obliged) without gonna/wanna overuse or yer/'em; a dry speaker in British understatement ("Oh what a good idea!" as a refusal) with no archaic words (a hand edit changed "Ye" to "You"). The contrast between the two is the main device for telling them apart.
-- **Chinese to Japanese.** Chinese has few gendered or hierarchical markers, so Japanese endings are a free design choice. Do not use gender role-language. A central AI stays in です・ます and loosens only through limited endings (〜だね, 〜かな); it must not drop to plain form mid-scene. A cold speaker is short, a hot one runs on.
+- **Japanese to English.** Japanese separates people by endings and honorifics; English cannot. Use register (vocabulary, contractions, vocatives, directness) and tags. Example set: a rural American speaker in a mild-to-moderate dialect (y'all, ain't, reckon, much obliged) without gonna/wanna overuse or yer/'em; a dry speaker in British understatement ("Oh what a good idea!" as a refusal) with no archaic words (a human editor changed the second speaker's archaic "Ye" to "You", so the contrast comes from register, not from archaic words). The contrast between the two is the main device for telling them apart.
+- **Chinese to Japanese.** Chinese has few gendered or hierarchical markers, so Japanese endings are a free design choice. Do not use gender role-language. A character who is an AI (for example the narrator-guide of a serial) stays in です・ます and loosens only through limited endings (〜だね, 〜かな); it must not drop to plain form mid-scene. A cold speaker is short, a hot one runs on.
 - **English to Japanese.** Not enough evidence of a fixed method; ask the author per work. In one sample, speech lines stand alone and tags are trimmed.
 
 ## Special cases
 
-- Hidden identity: give no tell that exposes it early, and keep enough continuity that the reveal feels earned on re-reading. The target distance is: the same person, after the burdens in between.
+- Hidden identity: give no tell that exposes it early, and keep enough continuity that the reveal feels earned on re-reading. The target distance: when the reveal comes, the reader should recognise the same person, changed only by what happened in between.
 - Same character in different document types: keep a register table (institution, encyclopedia, memo, letter, log, news, stream).
 - A character whose native language is the target language is where translationese shows most. Give a separate voice entry and read it aloud.
 - Swearing: fix per character (a commander's "Goddammit", a dry speaker's "Madness!"). Swearing is translated by the feeling (urgent anger, contempt), not by the word.

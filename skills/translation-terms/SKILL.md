@@ -47,7 +47,7 @@ Read policy, glossary, the voices for this passage, the summary of the previous 
 
 | Failure | Fix |
 |---|---|
-| A refrain rendered differently each time (one phrase rendered two different ways across chapters) | Put one form in the refrain table; make every appearance match |
+| A refrain rendered differently each time (a recurring phrase such as "the tide that binds all things" rendered once as that phrase and once as just "the tide") | Put one form in the refrain table; make every appearance match |
 | Org name or abbreviation that does not work in the target language | Follow the target language's convention; record in glossary and banned list |
 | Parallel workers lost the thread across parts | Keep summaries current; do one read-through of the whole at the end |
 | Author decisions undated or unlogged | Date every decision in the consistency notes |

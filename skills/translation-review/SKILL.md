@@ -14,7 +14,7 @@ Two modes. In **answering mode** the author reviews the assistant's translation.
 
 The author sends the target line quoted with "> " and a short comment in the author's own language. Typical comments:
 
-- Why was this word chosen?
+- Why did you choose "passed" here?
 - This sentence is too long; split it.
 - Would "Yeah" be better than "Sure"?
 - Make it a full sentence.

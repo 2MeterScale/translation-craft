@@ -38,7 +38,7 @@ For a long work, build once before translating: sections and sizes, time layers,
 
 | Failure | Fix |
 |---|---|
-| Surprise lands on the wrong thing (an exclamation read as one thing when it is two: first a question about a place, then shock at one man running a whole farm) | Name the target of each emotion in the note before drafting |
+| Surprise lands on the wrong thing (an exclamation such as "Paris? Just you?!" read as one emotion when it is two: first a question about the place, then shock that one person runs the whole farm) | Name the target of each emotion in the note before drafting |
 | Reading the word, not the scene (a word's dictionary sense does not fit the situation) | Ask what the line does in the scene |
 | An implied thing taken as explicit, or the reverse | List what is unsaid; do not add it |
 | A source slip "corrected" in the draft | Keep it; report it |

@@ -22,7 +22,7 @@ Based on a Japanese genre-fiction project with a policy, glossary, character she
 
 Edits made by hand to the assistant's drafts of two chapters:
 
-- "Ye" to "You"; a formal address for a relative to a casual one ("Uncle" to "Pops"); "in a fashion of dress" to "get-up"; a crude word to a clinical one; a literal phrase to an idiom ("the man's head was wrong somewhere" to "had a screw loose").
+- "Ye" to "You"; a formal address for a relative to a casual one ("Uncle" to "Pops"); "in a fashion of dress" to "get-up"; a crude word to a clinical one ("human shit" to "human feces"); a literal phrase to an idiom ("the man's head was wrong somewhere" to "had a screw loose").
 - A long participle sentence made into "Seeing X, seeing Y, ...".
 - "a man could hardly believe it" to "of all things".
 - Speaker tags added where the assistant's version had none ("the leader managed", "stammered the leader").
@@ -31,4 +31,4 @@ Direction: plainer words, shorter dependency, spoken rhythm. Read it as a trend,
 
 ## Provisional decisions
 
-Keep a project's provisional choices in its glossary, marked as overturnable by the author. Examples of what belongs there: a coined slur for a fantasy race, a casual "ladies and gents", ".50 BMG" with a space, a thesis phrase kept in quotation marks.
+Keep a project's provisional choices in its glossary, marked as overturnable by the author. Examples of what belongs there: a coined slur for a fantasy race (for example "knife-ear" for an elf), a casual "ladies and gents", ".50 BMG" with a space, a thesis phrase kept in quotation marks.

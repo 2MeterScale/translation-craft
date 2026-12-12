@@ -4,7 +4,7 @@ Evidence is thin here. Two sources: (1) one short English story with a draft, a 
 
 ## What the final text does differently from the draft
 
-- Dialogue lines stand alone and the tag after them is trimmed (a bare quoted line alone, not the quote followed by "Mrs. X said").
+- Dialogue lines stand alone and the tag after them is trimmed (a bare quoted line alone, not the quote followed by "Mrs. X said" (「ごめんなさい」 alone, not 「ごめんなさい」とX夫人は言った。)).
 - Paragraphs begin with a full-width space.
 - Dashes are "──" (box-drawing) with the content set inside; the draft used "――".
 - A long sentence is rebuilt around its cause and result, sometimes split in two; the draft kept more of the source's clause order.
@@ -14,7 +14,7 @@ Evidence is thin here. Two sources: (1) one short English story with a draft, a 
 ## Rules stated in review
 
 - You need not preserve the source's sentence structure or words, and doing so often produces very unnatural sentences. Find which information is weighted and translate the gist.
-- Be concise: a short "whereabouts unknown" statement over a literal rendering.
+- Be concise: a short statement (for example 「現在地は不明です。」 rather than a clause-by-clause rendering) over a literal rendering.
 - A "be to" construction in a procedure section is duty or order. Translate terms into Japanese rather than leaving them in the source script (a long containment-room name is rendered in full, not left in English).
 - Read the context for the subject of a verb (who poured the chocolate: the entity).
 - Irony is irony: read a line as sarcasm when the context says so.

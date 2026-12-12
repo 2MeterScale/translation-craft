@@ -27,5 +27,5 @@ For every two-kanji word ask: is it in a Japanese reader's everyday or technical
 
 - Central AI: です・ます throughout; loosens only through limited endings. Cold speaker short, hot speaker runs on; keep the contrast.
 - Humour is a drop: serious set-up, short concrete punchline. Poetic or hallucinatory passages are not made clear.
-- Keep the count and place of dashes and ellipses, long vowels and repeats (a repeated phrase said five times stays five).
+- Keep the count and place of dashes and ellipses, long vowels and repeats (for example "快一点" said five times stays five times).
 - Tense scenes: short sentences, fewer 、, noun-endings, the tag only if needed.

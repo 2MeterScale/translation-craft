@@ -12,6 +12,8 @@ Translation is a bundle of separate crafts, and this workflow treats it as such:
 
 The one idea: let the target reader feel what a native reader of the source felt (原文を読んでネイティブの人間が得た感情を、訳文の読者にも感じさせる). Translate the effect, not the meaning. The assistant's pull is toward the most ordinary phrasing in the target language (averaging, called 平均化 in Japanese). The skills exist to stop that pull.
 
+"The author" throughout means the human who owns the translation and does the hand edits; "the assistant" is the AI.
+
 How firm each rule is: `references/evidence.md`. How to run this on a given tool (delegating a pass to a helper agent, where skills live): `references/harnesses.md`. Before starting, read the project's own notes and rules on translation (policy, glossary, voice sheets, summaries); they come first.
 
 ## Who does what
